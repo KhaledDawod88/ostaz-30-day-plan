@@ -1,0 +1,40 @@
+name: build
+
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Topic for the sample plan"
+        required: false
+        default: "Machine learning"
+  schedule:
+    - cron: "0 6 * * 1"   # weekly, Monday 06:00 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run offline tests
+        run: python tests/test_tutor.py
+
+      - name: Generate a real plan
+        run: |
+          python src/tutor.py --topic "${{ github.event.inputs.topic || 'Machine learning' }}" \
+            --out out/ --save-json out/last-run-sources.json
+
+      - name: Upload plan
+        uses: actions/upload-artifact@v4
+        with:
+          name: learning-plan
+          path: out/
+          retention-days: 14
