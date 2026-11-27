@@ -1,0 +1,245 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KhaledDawod//ostaz-30-day-plan//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day1@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261128T180000
+DTEND:20261128T190000
+SUMMARY:Day 1: The big picture: what is Machine learning?
+DESCRIPTION:Write down 3 things you remember about The big picture: what is Machine learning? without looking back\, then check yourself. | https://en.wikipedia.org/wiki/Machine_learning
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day2@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261129T180000
+DTEND:20261129T190000
+SUMMARY:Day 2: History
+DESCRIPTION:Explain History out loud in your own words\, as if teaching a friend. | https://en.wikipedia.org/wiki/Machine_learning#History
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day3@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261130T180000
+DTEND:20261130T190000
+SUMMARY:Day 3: Practice day: use what you learned
+DESCRIPTION:Make 5 flashcards about History: question on the front\, answer on the back.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day4@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261201T180000
+DTEND:20261201T190000
+SUMMARY:Day 4: Relationships to other fields
+DESCRIPTION:Draw a small diagram or mind map of Relationships to other fields. | https://en.wikipedia.org/wiki/Machine_learning#Relationships_to_other_fields
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day5@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261202T180000
+DTEND:20261202T190000
+SUMMARY:Day 5: Theory
+DESCRIPTION:Summarize today's idea in exactly 3 sentences. | https://en.wikipedia.org/wiki/Machine_learning#Theory
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day6@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261203T180000
+DTEND:20261203T190000
+SUMMARY:Day 6: Practice day: use what you learned
+DESCRIPTION:Write down 3 things you remember about Theory without looking back\, then check yourself.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day7@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261204T180000
+DTEND:20261204T190000
+SUMMARY:Day 7: Approaches
+DESCRIPTION:Explain Approaches out loud in your own words\, as if teaching a friend. | https://en.wikipedia.org/wiki/Machine_learning#Approaches
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day8@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261205T180000
+DTEND:20261205T190000
+SUMMARY:Day 8: Models
+DESCRIPTION:Make 5 flashcards about Models: question on the front\, answer on the back. | https://en.wikipedia.org/wiki/Machine_learning#Models
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day9@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261206T180000
+DTEND:20261206T190000
+SUMMARY:Day 9: Practice day: use what you learned
+DESCRIPTION:Draw a small diagram or mind map of Models.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day10@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261207T180000
+DTEND:20261207T190000
+SUMMARY:Day 10: Uses
+DESCRIPTION:Summarize today's idea in exactly 3 sentences. | https://en.wikipedia.org/wiki/Machine_learning#Uses
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day11@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261208T180000
+DTEND:20261208T190000
+SUMMARY:Day 11: Limitations
+DESCRIPTION:Write down 3 things you remember about Limitations without looking back\, then check yourself. | https://en.wikipedia.org/wiki/Machine_learning#Limitations
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day12@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261209T180000
+DTEND:20261209T190000
+SUMMARY:Day 12: Practice day: use what you learned
+DESCRIPTION:Explain Limitations out loud in your own words\, as if teaching a friend.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day13@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261210T180000
+DTEND:20261210T190000
+SUMMARY:Day 13: Model assessments
+DESCRIPTION:Make 5 flashcards about Model assessments: question on the front\, answer on the back. | https://en.wikipedia.org/wiki/Machine_learning#Model_assessments
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day14@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261211T180000
+DTEND:20261211T190000
+SUMMARY:Day 14: Ethics
+DESCRIPTION:Draw a small diagram or mind map of Ethics. | https://en.wikipedia.org/wiki/Machine_learning#Ethics
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day15@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261212T180000
+DTEND:20261212T190000
+SUMMARY:Day 15: Practice day: use what you learned
+DESCRIPTION:Summarize today's idea in exactly 3 sentences.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day16@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261213T180000
+DTEND:20261213T190000
+SUMMARY:Day 16: Hardware
+DESCRIPTION:Write down 3 things you remember about Hardware without looking back\, then check yourself. | https://en.wikipedia.org/wiki/Machine_learning#Hardware
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day17@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261214T180000
+DTEND:20261214T190000
+SUMMARY:Day 17: Software
+DESCRIPTION:Explain Software out loud in your own words\, as if teaching a friend. | https://en.wikipedia.org/wiki/Machine_learning#Software
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day18@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261215T180000
+DTEND:20261215T190000
+SUMMARY:Day 18: Practice day: use what you learned
+DESCRIPTION:Make 5 flashcards about Software: question on the front\, answer on the back.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day19@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261216T180000
+DTEND:20261216T190000
+SUMMARY:Day 19: Journals
+DESCRIPTION:Draw a small diagram or mind map of Journals. | https://en.wikipedia.org/wiki/Machine_learning#Journals
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day20@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261217T180000
+DTEND:20261217T190000
+SUMMARY:Day 20: Conferences
+DESCRIPTION:Summarize today's idea in exactly 3 sentences. | https://en.wikipedia.org/wiki/Machine_learning#Conferences
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day21@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261218T180000
+DTEND:20261218T190000
+SUMMARY:Day 21: Practice day: use what you learned
+DESCRIPTION:Write down 3 things you remember about Conferences without looking back\, then check yourself.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day22@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261219T180000
+DTEND:20261219T190000
+SUMMARY:Day 22: Practice day: use what you learned
+DESCRIPTION:Explain Conferences out loud in your own words\, as if teaching a friend.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day23@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261220T180000
+DTEND:20261220T190000
+SUMMARY:Day 23: Practice day: use what you learned
+DESCRIPTION:Make 5 flashcards about Conferences: question on the front\, answer on the back.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day24@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261221T180000
+DTEND:20261221T190000
+SUMMARY:Day 24: Practice day: use what you learned
+DESCRIPTION:Draw a small diagram or mind map of Conferences.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day25@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261222T180000
+DTEND:20261222T190000
+SUMMARY:Day 25: Practice day: use what you learned
+DESCRIPTION:Summarize today's idea in exactly 3 sentences.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day26@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261223T180000
+DTEND:20261223T190000
+SUMMARY:Day 26: Practice day: use what you learned
+DESCRIPTION:Write down 3 things you remember about Conferences without looking back\, then check yourself.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day27@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261224T180000
+DTEND:20261224T190000
+SUMMARY:Day 27: Practice day: use what you learned
+DESCRIPTION:Explain Conferences out loud in your own words\, as if teaching a friend.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day28@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261225T180000
+DTEND:20261225T190000
+SUMMARY:Day 28: Practice day: use what you learned
+DESCRIPTION:Make 5 flashcards about Conferences: question on the front\, answer on the back.
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day29@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261226T180000
+DTEND:20261226T190000
+SUMMARY:Day 29: Review day: test yourself
+DESCRIPTION:Draw a small diagram or mind map of Review day: test yourself. | https://en.wikipedia.org/wiki/Machine_learning
+END:VEVENT
+BEGIN:VEVENT
+UID:ostaz-30-day-plan-Machine-learning-day30@khaleddawod
+DTSTAMP:20261127T194943Z
+DTSTART:20261227T180000
+DTEND:20261227T190000
+SUMMARY:Day 30: Next steps: keep going
+DESCRIPTION:Summarize today's idea in exactly 3 sentences.
+END:VEVENT
+END:VCALENDAR
